@@ -1,0 +1,1 @@
+(SECUSO) Food Tracker allows tracking your daily calorie consumption.
